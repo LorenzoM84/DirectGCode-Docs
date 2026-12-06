@@ -1,6 +1,6 @@
 # DirectGCode Cloud · Technical knowledge base
 
-**Documented version: 0.3.69**
+**Documented version: 0.3.70**
 
 For guidance on a specific workstation, check the installed version.
 
@@ -69,7 +69,7 @@ You can review the model and available toolpaths, inspect the generated program 
 
 ## DG-10 · Machining operations and examples
 
-The documented STEP workflow covers examples of facing, pocket machining, machining central openings and drilling. 2.5D roughing can use trochoidal toolpaths on pockets and slots where the geometry and tooling are compatible. Version 0.3.69 supports recognising STEP pocket floors with holes below the floor. Check which operations are available for the model and profile before generating the program.
+The documented STEP workflow covers examples of facing, pocket machining, machining central openings and drilling. 2.5D roughing can use trochoidal toolpaths on pockets and slots where the geometry and tooling are compatible. The STEP workflow can recognise pocket floors with holes beneath them. In version 0.3.70, STEP review lets you select the walls to finish, set separate roughing and finishing stock allowances, and confirm cutter radius compensation where available. Check which operations are available for the model and profile before generating the program.
 
 These synthetic examples illustrate the operations you can review.
 
@@ -79,7 +79,7 @@ These synthetic examples illustrate the operations you can review.
 
 ## DG-11 · Preview, simulation and review
 
-Compare the toolpath preview with the model, work zero and operation order. In simulation, check entry moves, retracts, rapid moves and possible interference in the modelled setup. For an indexed 3+1 operation, also check orientation, rotation and axis travel on the qualified profile. The preview shows the path in the setup represented on screen. Checking it on the machine and approving the program remain the operator’s responsibility.
+Compare the toolpath preview with the model, work zero and operation order. In simulation, check entry moves, retracts, rapid moves and possible interference in the modelled setup. For an indexed 3+1 operation, also check orientation, rotation and axis travel on the qualified profile. For STEP pockets, the review shows the clearance beyond the stock edge at verified openings and flags when the clearing path stays inside the pocket. For operations using cutter radius compensation, check the D offset in the machine profile. The preview shows the path in the setup represented on screen. Checking it on the machine and approving the program remain the operator’s responsibility.
 
 In the CNC workspace, simulation confirmation applies to the current program and setup. If either changes, review and confirm again before any transfer. Before use on the machine, the operator must verify and approve the program, tools, offsets, dimensions, work zero and workholding under shop procedures.
 

@@ -1,6 +1,6 @@
 # DirectGCode Cloud · Base di conoscenza tecnica
 
-**Versione documentata: 0.3.69**
+**Versione documentata: 0.3.70**
 
 Per indicazioni su una postazione specifica, verifica la versione installata.
 
@@ -69,7 +69,7 @@ Puoi rivedere il modello e i percorsi utensile disponibili, consultare il progra
 
 ## DG-10 · Lavorazioni ed esempi
 
-Il flusso STEP documentato comprende casi di spianatura, lavorazione di tasche, aperture centrali e forature. La sgrossatura 2,5D può usare percorsi trocoidali su tasche e asole compatibili con la geometria e l’utensile. La 0.3.69 supporta il riconoscimento di fondi tasca STEP con fori sotto il piano. Verifica le operazioni disponibili sul modello e sul profilo prima di generare il programma.
+Il flusso STEP documentato comprende casi di spianatura, lavorazione di tasche, aperture centrali e forature. La sgrossatura 2,5D può usare percorsi trocoidali su tasche e asole compatibili con la geometria e l’utensile. Il flusso STEP supporta il riconoscimento di fondi tasca con fori sotto il piano. Nella revisione STEP della 0.3.70 puoi selezionare le pareti da finire, impostare separatamente il sovrametallo di sgrossatura e quello di finitura e confermare la correzione raggio dove disponibile. Verifica le operazioni disponibili sul modello e sul profilo prima di generare il programma.
 
 Questi casi sintetici illustrano le operazioni verificabili.
 
@@ -79,7 +79,7 @@ Questi casi sintetici illustrano le operazioni verificabili.
 
 ## DG-11 · Anteprima, simulazione e revisione
 
-Confronta l’anteprima del percorso con il modello, lo zero pezzo e l’ordine delle operazioni. In simulazione controlla ingressi, ritrazioni, movimenti rapidi e possibili interferenze nel setup rappresentato. Per una lavorazione 3+1, controlla anche orientamento, rotazione e corse sul profilo qualificato. Un’anteprima mostra il percorso nel setup rappresentato. La verifica sulla macchina e l’approvazione del programma restano responsabilità dell’operatore.
+Confronta l’anteprima del percorso con il modello, lo zero pezzo e l’ordine delle operazioni. In simulazione controlla ingressi, ritrazioni, movimenti rapidi e possibili interferenze nel setup rappresentato. Per una lavorazione 3+1, controlla anche orientamento, rotazione e corse sul profilo qualificato. Nelle tasche STEP, la revisione indica il margine di uscita dello svuotamento sui bordi con sbocco verificato e segnala quando il percorso rimane all’interno della tasca. Per le lavorazioni con correzione raggio, controlla il correttore D del profilo macchina. Un’anteprima mostra il percorso nel setup rappresentato. La verifica sulla macchina e l’approvazione del programma restano responsabilità dell’operatore.
 
 In Banco CNC la conferma della simulazione riguarda il programma e il setup correnti. Se cambia uno dei due, rivedi e conferma di nuovo prima di un eventuale trasferimento. Prima dell’uso in macchina, l’operatore deve verificare e approvare programma, utensili, correttori, quote, zero e attrezzaggio secondo le procedure d’officina.
 
